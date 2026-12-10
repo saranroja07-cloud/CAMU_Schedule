@@ -129,7 +129,7 @@ index.html
 </div>
 
 <footer class="bg-primary text-white text-center p-3">
-    Created by Kesavan
+    Created by Saravanan Mani
 </footer>
 
 </body>
